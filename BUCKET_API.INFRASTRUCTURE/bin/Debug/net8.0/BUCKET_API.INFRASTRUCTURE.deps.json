@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BUCKET_API.INFRASTRUCTURE/1.0.0": {
+        "dependencies": {
+          "BUCKET_API.CORE": "1.0.0"
+        },
+        "runtime": {
+          "BUCKET_API.INFRASTRUCTURE.dll": {}
+        }
+      },
+      "BUCKET_API.CORE/1.0.0": {
+        "runtime": {
+          "BUCKET_API.CORE.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BUCKET_API.INFRASTRUCTURE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BUCKET_API.CORE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

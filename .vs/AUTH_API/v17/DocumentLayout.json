@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api\\controllers\\bucketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|solutionrelative:bucket_api\\controllers\\bucketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BucketController.cs",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\Controllers\\BucketController.cs",
+              "RelativeDocumentMoniker": "BUCKET_API\\Controllers\\BucketController.cs",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\Controllers\\BucketController.cs",
+              "RelativeToolTip": "BUCKET_API\\Controllers\\BucketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:42:57.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

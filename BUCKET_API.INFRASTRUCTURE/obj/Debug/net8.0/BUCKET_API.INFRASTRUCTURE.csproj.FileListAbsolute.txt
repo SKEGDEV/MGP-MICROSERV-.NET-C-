@@ -1,0 +1,15 @@
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\bin\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.deps.json
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\bin\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.dll
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\bin\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.pdb
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\bin\Debug\net8.0\BUCKET_API.CORE.dll
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\bin\Debug\net8.0\BUCKET_API.CORE.pdb
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.csproj.AssemblyReference.cache
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.AssemblyInfoInputs.cache
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.AssemblyInfo.cs
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.csproj.CoreCompileInputs.cache
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_A.A997B8D5.Up2Date
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.dll
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\refint\BUCKET_API.INFRASTRUCTURE.dll
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.pdb
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\ref\BUCKET_API.INFRASTRUCTURE.dll
