@@ -13,3 +13,4 @@ C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRAST
 C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\refint\BUCKET_API.INFRASTRUCTURE.dll
 C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.pdb
 C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\ref\BUCKET_API.INFRASTRUCTURE.dll
+C:\Users\skegd\OneDrive\Documents\Workspace\Projects\AUTH_API\BUCKET_API.INFRASTRUCTURE\obj\Debug\net8.0\BUCKET_API.INFRASTRUCTURE.sourcelink.json

@@ -16,18 +16,38 @@ namespace BUCKET_API.APPLICATION.Services
             _helper = helper;
             _successDictionary = successDictionary;
         }
-        public async Task<ResponseDTO<bool>> UploadFileAsync(CreateFileDTO request)
+        public async Task<ResponseDTO<bool>> UploadFilesMassiveAsync(RequestCreateFileDTO request)
         {
             try
             {
-                request.pathFile = _helper.GetFilePath(request.FileName);
-                bool result = await _filesManagementService.SaveFileAsync(request);
+                if(request.files.Count == 1)
+                {
+
+                }
+                int concurrency = 2;
+                string fileName = string.Empty;
+                string filePath = string.Empty;
+                using var semaphore = new SemaphoreSlim(concurrency);
+                var tasks = request.files.Select(async (file, index) =>
+                {
+                    try
+                    {
+                        fileName = _helper.buildFileName($"{request.fileSystem}_I{index}", file.fileExtension, file.fileType);
+                        filePath = _helper.GetFilePath(fileName);
+                        await _filesManagementService.SaveFileAsync(filePath, fileName, file.fileBase64);
+                    }
+                    finally
+                    {
+                        semaphore.Release();
+                    }
+                });
+                await Task.WhenAll(tasks);
                 return new ResponseDTO<bool>
                 {
                     success = true,
                     statusCode = 200,
                     message = _successDictionary.GetMessage(_successDictionary.SFL001),
-                    data = result,
+                    data = true,
                     traceId = _helper.GetTraceId()
                 };
             }

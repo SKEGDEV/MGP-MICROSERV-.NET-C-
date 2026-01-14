@@ -12,19 +12,18 @@ namespace BUCKET_API.INFRASTRUCTURE.FilesManagement
         {
             _errors = errors;
         }
-        public async Task<bool> SaveFileAsync(CreateFileDTO request)
+        public async Task SaveFileAsync(string pathFile, string fileName, string b64Content)
         {
             try
             {
 
-                if(!Directory.Exists(request.pathFile))
+                if(!Directory.Exists(pathFile))
                 {
-                    Directory.CreateDirectory(request.pathFile);
+                    Directory.CreateDirectory(pathFile);
                 }   
-                string b64img = Regex.Replace(request.Base64Content, @"^data:image\/[a-zA-Z-]+;base64,", string.Empty);
+                string b64img = Regex.Replace(b64Content, @"^data:image\/[a-zA-Z-]+;base64,", string.Empty);
                 byte[] fileBytes = Convert.FromBase64String(b64img);
-                await File.WriteAllBytesAsync($"{request.pathFile}/{request.FileName}", fileBytes);
-                return true;
+                await File.WriteAllBytesAsync($"{pathFile}/{fileName}", fileBytes);
             }
             catch (Exception ex)
             {

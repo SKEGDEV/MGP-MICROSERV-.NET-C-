@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api\\controllers\\bucketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|solutionrelative:bucket_api\\controllers\\bucketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B23D7437-1E92-4E4A-9B82-078AF90CADF2}|BUCKET_API.INFRASTRUCTURE\\BUCKET_API.INFRASTRUCTURE.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api.infrastructure\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B23D7437-1E92-4E4A-9B82-078AF90CADF2}|BUCKET_API.INFRASTRUCTURE\\BUCKET_API.INFRASTRUCTURE.csproj|solutionrelative:bucket_api.infrastructure\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB741EC0-B8EF-4D18-9CEA-4FBBA73979D1}|BUCKET_API.APPLICATION\\BUCKET_API.APPLICATION.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api.application\\services\\bucketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB741EC0-B8EF-4D18-9CEA-4FBBA73979D1}|BUCKET_API.APPLICATION\\BUCKET_API.APPLICATION.csproj|solutionrelative:bucket_api.application\\services\\bucketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D0F5BC-5D7C-4B76-AD34-55AD4D27239E}|BUCKET_API.CORE\\BUCKET_API.CORE.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api.core\\dtos\\other\\createdbfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D0F5BC-5D7C-4B76-AD34-55AD4D27239E}|BUCKET_API.CORE\\BUCKET_API.CORE.csproj|solutionrelative:bucket_api.core\\dtos\\other\\createdbfiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{177FC2E1-C821-451E-84FC-1CC64AD73876}|BUCKET_API\\BUCKET_API.csproj|solutionrelative:bucket_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D0F5BC-5D7C-4B76-AD34-55AD4D27239E}|BUCKET_API.CORE\\BUCKET_API.CORE.csproj|c:\\users\\skegd\\onedrive\\documents\\workspace\\projects\\auth_api\\bucket_api.core\\dtos\\request\\requestcreatefiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D0F5BC-5D7C-4B76-AD34-55AD4D27239E}|BUCKET_API.CORE\\BUCKET_API.CORE.csproj|solutionrelative:bucket_api.core\\dtos\\request\\requestcreatefiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +30,68 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BucketController.cs",
-              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\Controllers\\BucketController.cs",
-              "RelativeDocumentMoniker": "BUCKET_API\\Controllers\\BucketController.cs",
-              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\Controllers\\BucketController.cs",
-              "RelativeToolTip": "BUCKET_API\\Controllers\\BucketController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CreateDBFileDTO.cs",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.CORE\\DTOs\\Other\\CreateDBFileDTO.cs",
+              "RelativeDocumentMoniker": "BUCKET_API.CORE\\DTOs\\Other\\CreateDBFileDTO.cs",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.CORE\\DTOs\\Other\\CreateDBFileDTO.cs",
+              "RelativeToolTip": "BUCKET_API.CORE\\DTOs\\Other\\CreateDBFileDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-23T03:42:57.242Z",
+              "WhenOpened": "2025-12-12T00:30:54.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.INFRASTRUCTURE\\Repositories\\FileRepository.cs",
+              "RelativeDocumentMoniker": "BUCKET_API.INFRASTRUCTURE\\Repositories\\FileRepository.cs",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.INFRASTRUCTURE\\Repositories\\FileRepository.cs",
+              "RelativeToolTip": "BUCKET_API.INFRASTRUCTURE\\Repositories\\FileRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowC0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T00:22:03.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestCreateFileDTO.cs",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.CORE\\DTOs\\Request\\RequestCreateFileDTO.cs",
+              "RelativeDocumentMoniker": "BUCKET_API.CORE\\DTOs\\Request\\RequestCreateFileDTO.cs",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.CORE\\DTOs\\Request\\RequestCreateFileDTO.cs",
+              "RelativeToolTip": "BUCKET_API.CORE\\DTOs\\Request\\RequestCreateFileDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:55:55.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\appsettings.json",
+              "RelativeDocumentMoniker": "BUCKET_API\\appsettings.json",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API\\appsettings.json",
+              "RelativeToolTip": "BUCKET_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T00:54:50.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BucketService.cs",
+              "DocumentMoniker": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.APPLICATION\\Services\\BucketService.cs",
+              "RelativeDocumentMoniker": "BUCKET_API.APPLICATION\\Services\\BucketService.cs",
+              "ToolTip": "C:\\Users\\skegd\\OneDrive\\Documents\\Workspace\\Projects\\AUTH_API\\BUCKET_API.APPLICATION\\Services\\BucketService.cs",
+              "RelativeToolTip": "BUCKET_API.APPLICATION\\Services\\BucketService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T00:47:23.648Z",
               "EditorCaption": ""
             }
           ]

@@ -10,6 +10,10 @@ namespace BUCKET_API.APPLICATION.Helpers
         {
             _settings = settings;
         }
+        public string buildFileName(string fileSystem, string fileExtension, string fileType)
+        {
+            return $"{fileType}_{fileSystem}_{DateTime.UtcNow.ToString("yyyyMMddHHmmss")}.{fileExtension}";
+        }
         public string GetFilePath(string fileName)
         {
             string lower = fileName.ToLower();

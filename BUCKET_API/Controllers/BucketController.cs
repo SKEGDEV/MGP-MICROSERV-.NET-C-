@@ -1,6 +1,6 @@
 ﻿using BUCKET_API.CORE.Interfaces;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using BUCKET_API.CORE.DTOs.Request;
 
 namespace BUCKET_API.Controllers
 {
@@ -14,7 +14,7 @@ namespace BUCKET_API.Controllers
             _bucketService = bucketService;
         }
         [HttpPost("upload")]
-        public async Task<IActionResult> UploadFile([FromBody] BUCKET_API.CORE.DTOs.Request.CreateFileDTO request)
+        public async Task<IActionResult> UploadFile([FromBody] RequestCreateFileDTO request)
         {
             var response = await _bucketService.UploadFileAsync(request);
             return StatusCode(response.statusCode, response);
