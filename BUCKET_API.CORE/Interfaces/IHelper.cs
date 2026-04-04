@@ -6,5 +6,6 @@ namespace BUCKET_API.CORE.Interfaces
         string GetFilePath(string fileName);
         string GetTraceId();
         public string buildFileName(string fileSystem, string fileExtension, string fileType);
+        string GetMimeType(string fileName);
     }
 }

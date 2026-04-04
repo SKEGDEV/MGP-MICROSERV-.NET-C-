@@ -10,9 +10,11 @@ namespace AUTH_API.INFRAESTRUCTURE.Repositories
     public class UserRepository : IUserRepository
     {
         private readonly DBContext _context;
-        public UserRepository(DBContext context) 
+        private readonly ICrypto _crypto;
+        public UserRepository(DBContext context, ICrypto crypto) 
         { 
             _context = context;
+            _crypto = crypto;
         }
         #region PublicMethods
         public async Task CreateNewUserAsync(SignupRequestDTO request)
@@ -23,7 +25,7 @@ namespace AUTH_API.INFRAESTRUCTURE.Repositories
                 email = request.email,
                 userSessionName = request.userSessionName,
                 userFullName = request.userFullName,
-                userPassword = request.userPassword,
+                userPassword = _crypto.HashPassword(request.userPassword),
                 userStatusId = 1,
                 userCreatedAt = DateTime.Now,
                 userLastLogin = null
@@ -54,10 +56,17 @@ namespace AUTH_API.INFRAESTRUCTURE.Repositories
             _context.User.Update(userUpdated);
             await _context.SaveChangesAsync();
         }
+        public async Task UpdateTraceIdUserAsync(string traceId, string sessionMethod)
+        {
+            User userWithNewTraceId = await GetUserBySessionMethodAsync(sessionMethod);
+            userWithNewTraceId.userTraceId = traceId;
+            _context.User.Update(userWithNewTraceId);
+            await _context.SaveChangesAsync();
+        }
         public async Task UpdateUserPasswordAsync(string newPassword, string sessionMethod)
         {
             User userWithNewPassword = await GetUserBySessionMethodAsync(sessionMethod);
-            userWithNewPassword.userPassword = newPassword;
+            userWithNewPassword.userPassword = _crypto.HashPassword(newPassword);
             _context.User.Update(userWithNewPassword);
             await _context.SaveChangesAsync();
         }

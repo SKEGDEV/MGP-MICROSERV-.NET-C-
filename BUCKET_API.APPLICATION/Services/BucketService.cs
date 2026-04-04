@@ -1,4 +1,5 @@
 ﻿using BUCKET_API.CORE.Dictionaries;
+using BUCKET_API.CORE.DTOs.Other;
 using BUCKET_API.CORE.DTOs.Request;
 using BUCKET_API.CORE.DTOs.Response;
 using BUCKET_API.CORE.Interfaces;
@@ -10,23 +11,27 @@ namespace BUCKET_API.APPLICATION.Services
         private readonly IFilesManagementService _filesManagementService;
         private readonly IHelper _helper;
         private readonly SuccessDictionary _successDictionary;
-        public BucketService(IFilesManagementService filesManagementService, IHelper helper, SuccessDictionary successDictionary)
+        private readonly IFileRepository _repository;
+        public BucketService(
+            IFilesManagementService filesManagementService, 
+            IHelper helper, 
+            SuccessDictionary successDictionary,
+            IFileRepository repository)
         {
             _filesManagementService = filesManagementService;
             _helper = helper;
             _successDictionary = successDictionary;
+            _repository = repository;
         }
-        public async Task<ResponseDTO<bool>> UploadFilesMassiveAsync(RequestCreateFileDTO request)
+        public async Task<ResponseDTO<List<string>>> UploadFilesAsync(RequestCreateFileDTO request)
         {
             try
             {
-                if(request.files.Count == 1)
-                {
-
-                }
                 int concurrency = 2;
                 string fileName = string.Empty;
                 string filePath = string.Empty;
+                List<CreateDBFileDTO> filesToSaveOnDB = new List<CreateDBFileDTO>();
+                List<string> fileNames = new List<string>();
                 using var semaphore = new SemaphoreSlim(concurrency);
                 var tasks = request.files.Select(async (file, index) =>
                 {
@@ -34,6 +39,16 @@ namespace BUCKET_API.APPLICATION.Services
                     {
                         fileName = _helper.buildFileName($"{request.fileSystem}_I{index}", file.fileExtension, file.fileType);
                         filePath = _helper.GetFilePath(fileName);
+                        filesToSaveOnDB.Add(new CreateDBFileDTO
+                        {
+                            keyFilter = request.keyFilter,
+                            fileName = fileName,
+                            phisicalPath = filePath,
+                            fileContentType = _helper.GetMimeType(fileName),
+                            fileType = file.fileType,
+                            system = request.fileSystem
+                        });
+                        fileNames.Add(fileName);
                         await _filesManagementService.SaveFileAsync(filePath, fileName, file.fileBase64);
                     }
                     finally
@@ -42,12 +57,13 @@ namespace BUCKET_API.APPLICATION.Services
                     }
                 });
                 await Task.WhenAll(tasks);
-                return new ResponseDTO<bool>
+                await _repository.SaveFilesAsync(filesToSaveOnDB);
+                return new ResponseDTO<List<string>>
                 {
                     success = true,
                     statusCode = 200,
                     message = _successDictionary.GetMessage(_successDictionary.SFL001),
-                    data = true,
+                    data = fileNames,
                     traceId = _helper.GetTraceId()
                 };
             }

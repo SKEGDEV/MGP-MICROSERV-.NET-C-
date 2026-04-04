@@ -34,5 +34,18 @@ namespace BUCKET_API.APPLICATION.Helpers
             string fecha = DateTime.UtcNow.ToString("yyyyMMddHHmmss");
             return $"{_settings.APP_ID}_{uid}_{fecha}";
         }
+        public string GetMimeType(string fileName)
+        {
+            var ext = Path.GetExtension(fileName).ToLower();
+            return ext switch
+            {
+                ".pdf" => "application/pdf",
+                ".jpg" => "image/jpeg",
+                ".jpeg" => "image/jpeg",
+                ".png" => "image/png",
+                ".gif" => "image/gif",
+                _ => "application/octet-stream"
+            };
+        }
     }
 }

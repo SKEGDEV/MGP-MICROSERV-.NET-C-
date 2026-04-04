@@ -1,11 +1,12 @@
 ﻿using BUCKET_API.CORE.DTOs.Other;
+using BUCKET_API.CORE.Interfaces;
 using BUCKET_API.DOMAIN.Entities;
 using BUCKET_API.INFRASTRUCTURE.Context;
 using Microsoft.EntityFrameworkCore;
 
 namespace BUCKET_API.INFRASTRUCTURE.Repositories
 {
-    public class FileRepository
+    public class FileRepository : IFileRepository
     {
         private readonly DBContext _context;
         public FileRepository(DBContext context)
@@ -13,7 +14,7 @@ namespace BUCKET_API.INFRASTRUCTURE.Repositories
             _context = context;
         }
         #region PublicMethods
-        public async Task CreateFilesMassiveAsync(List<CreateDBFileDTO> files)
+        public async Task SaveFilesAsync(List<CreateDBFileDTO> files)
         {
             string[] systemNames = files
                 .Select(x => x.system)
@@ -56,7 +57,7 @@ namespace BUCKET_API.INFRASTRUCTURE.Repositories
                     System = null
                 };
             }).ToList();
-            await _context.FileSystem.AddRangeAsync(filesEntities);
+            await _context.File.AddRangeAsync(filesEntities);
             await _context.SaveChangesAsync();
         }
         #endregion

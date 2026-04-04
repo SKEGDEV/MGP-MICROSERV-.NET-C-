@@ -9,6 +9,7 @@ namespace AUTH_API.DOMAIN.Entities
         public string userFullName { get; set; }
         public string userPassword { get; set; }
         public int userStatusId { get; set; }
+        public string userTraceId { get; set; }
         public DateTime userCreatedAt { get; set; }
         public DateTime? userLastLogin { get; set; }
 
