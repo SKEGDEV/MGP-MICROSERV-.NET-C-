@@ -1,4 +1,5 @@
-﻿using AUTH_API.CORE.Interfaces.Configuration;
+﻿using AUTH_API.CORE.DTOs.Other;
+using AUTH_API.CORE.Interfaces.Configuration;
 using AUTH_API.CORE.Interfaces.Infraestructure;
 using JwtCore;
 
@@ -41,7 +42,7 @@ namespace AUTH_API.INFRAESTRUCTURE.Crypto
             }
             return "";
         }
-        public async Task<(bool, string)> ValidateJWT(string token, string clientCode, string sessionID)
+        public async Task<ValidJWTDTO> ValidateJWT(string token, string clientCode, string sessionMethod)
         {
             string secretKey = await _SSOrepository.GetSecretKeyClientAsync(clientCode);
         }

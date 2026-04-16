@@ -10,4 +10,8 @@
     <Folder Include="Interfaces\Application\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AUTH_API.DOMAIN\AUTH_API.DOMAIN.csproj" />
+  </ItemGroup>
+
 </Project>
